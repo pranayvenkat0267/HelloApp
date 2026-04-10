@@ -2,13 +2,14 @@ package org.example;
 public class HelloWorld {
     public static void main(String[] args) {
 
-        // If no arguments, print Hello World
+        // Default case
         if (args.length == 0) {
             System.out.println("Hello, World!");
         } else {
-            // Loop through all names
-            for (int i = 0; i < args.length; i++) {
-                System.out.println("Hello, " + args[i] + "!");
+
+            // Enhanced for loop
+            for (String name : args) {
+                System.out.println("Hello, " + name + "!");
             }
         }
     }
